@@ -20,7 +20,7 @@ Sou um desenvolvedor de software com grande interesse em construir aplicações 
 ### [Projeto Final]([link-do-projeto](https://alanbatistaudf.github.io/Meu-portifolio/#sobre))
 Meu portfolio. https://alanbatistaudf.github.io/Meu-portifolio/#sobre
 
-### [Portfolio](link-do-projeto)
+### [Portfolio] https://github.com/alanbatistaudf/Meu-portifolio
 Descrição breve do que o projeto faz e suas principais características.
 
 
@@ -32,9 +32,7 @@ Descrição breve do que o projeto faz e suas principais características.
 ## 🌐 Conecte-se Comigo
 
 - **LinkedIn:** https://www.linkedin.com/in/alan-batista-b6813b285/
-- **Twitter:** [@SeuHandle](https://twitter.com/seuhandle)
-- **Email:** [seu.email@example.com](mailto:seu.email@example.com)
-- **Portfólio:** [Seu Website](https://seuwebsite.com)
+- **Portfólio:**](https://github.com/alanbatistaudf/Meu-portifolio)
 
 ## 📝 Últimos Posts do Blog
 
