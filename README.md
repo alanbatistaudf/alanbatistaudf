@@ -18,7 +18,7 @@ Sou um desenvolvedor de software com grande interesse em construir aplicações 
 ## 🎯 Projetos em Destaque
 
 ### [Projeto Final]([link-do-projeto](https://alanbatistaudf.github.io/Meu-portifolio/#sobre))
-Meu portfolio.
+Meu portfolio. https://alanbatistaudf.github.io/Meu-portifolio/#sobre
 
 ### [Nome do Projeto](link-do-projeto)
 Descrição breve do que o projeto faz e suas principais características.
