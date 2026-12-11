@@ -32,7 +32,7 @@ Descrição breve do que o projeto faz e suas principais características.
 
 ## 🌐 Conecte-se Comigo
 
-- **LinkedIn:** [Seu Perfil no LinkedIn]([[https://linkedin.com/in/seuperfil]
+- **LinkedIn:** [Seu Perfil no LinkedIn]https://www.linkedin.com/in/alan-batista-b6813b285/
 - **Twitter:** [@SeuHandle](https://twitter.com/seuhandle)
 - **Email:** [seu.email@example.com](mailto:seu.email@example.com)
 - **Portfólio:** [Seu Website](https://seuwebsite.com)
